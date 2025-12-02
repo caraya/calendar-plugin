@@ -1,0 +1,21 @@
+{
+  "name": "@elrond25/eleventy-calendar-plugin",
+  "version": "1.0.0",
+  "description": "An Eleventy plugin that provides a graphical calendar view of your site's publishing schedule, showing both upcoming and past posts. Each calendar entry links to the post and displays the source markdown file name.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caraya/calendar-plugin.git"
+  },
+  "keywords": [],
+  "author": "Carlos Araya <carlos.araya@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/caraya/calendar-plugin/issues"
+  },
+  "homepage": "https://github.com/caraya/calendar-plugin#readme"
+}
