@@ -53,13 +53,21 @@ Pass options as the second argument to `addPlugin`:
   - `past`: Background for past days (default: `'#f5f5f5'`)
   - `future`: Background for future days (default: `'#fff'`)
 - `layout`: Layout style (currently only `'grid'` supported)
+- `polyfillUrl`: URL for the Temporal polyfill (default: jsdelivr CDN)
 
 ## Usage
 
 In your Eleventy templates (e.g., `.njk`, `.md`):
 
+**Nunjucks (.njk):**
+
 - For current month: `{% publishingCalendar %}`
-- For specific month: `{% publishingCalendar month year %}` (e.g., `{% publishingCalendar 11 2025 %}`)
+- For specific month: `{% publishingCalendar 11, 2025 %}` (Note the comma)
+
+**Liquid (.liquid):**
+
+- For current month: `{% publishingCalendar %}`
+- For specific month: `{% publishingCalendar 11 2025 %}`
 
 The plugin generates HTML with inline CSS. Override styles in your site's CSS for customization.
 
